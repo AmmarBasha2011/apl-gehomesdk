@@ -1,20 +1,20 @@
 {
-  "name": "gehomesdk",
-  "package": "gehomesdk",
-  "version": "1.0.0",
-  "title": "مكتبة gehomesdk — مكتبة gehomesdk للغة APL للغة APL",
-  "description": "مكتبة gehomesdk للغة APL. كلمات عربية للغة APL تلف حزمة gehomesdk.",
-  "entry": "gehomesdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gehomesdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gehomesdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gehomesdk"
+ "name": "gehomesdk",
+ "package": "gehomesdk",
+ "version": "1.0.0",
+ "title": "مكتبة gehomesdk للغة APL",
+ "description": "مكتبة gehomesdk للغة APL. كلمات عربية للغة APL تلف حزمة gehomesdk.",
+ "entry": "gehomesdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gehomesdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gehomesdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gehomesdk"
 }
